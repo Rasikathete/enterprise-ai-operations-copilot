@@ -1,0 +1,80 @@
+{
+  "info": {
+    "name": "EnterpriseAI Operations Copilot API",
+    "_postman_id": "9f7c1f20-4c9e-4f10-81c9-enterpriseai",
+    "description": "End-to-end Postman collection for ASP.NET Core Gateway + Python FastAPI AI Service.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:5050" },
+    { "key": "aiUrl", "value": "http://localhost:8001" },
+    { "key": "token", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Auth - Login (Admin)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"admin@enterprise.ai\",\n  \"password\": \"Password123!\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Assistant - Ask Grounded Policy Question",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "{{baseUrl}}/api/assistant/chat",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"How many casual leaves can I take?\",\n  \"conversationHistory\": []\n}"
+        }
+      }
+    },
+    {
+      "name": "Tickets - Create with AI Triage",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "{{baseUrl}}/api/tickets",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"VPN authentication timeout on macOS\",\n  \"description\": \"Cisco AnyConnect fails with Okta push timeout every morning.\",\n  \"department\": \"Engineering\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Analytics - Overview",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/api/analytics/overview"
+      }
+    },
+    {
+      "name": "Audit Logs (Admin Only)",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/api/audit-logs"
+      }
+    },
+    {
+      "name": "Python AI - Health",
+      "request": {
+        "method": "GET",
+        "url": "{{aiUrl}}/health"
+      }
+    }
+  ]
+}

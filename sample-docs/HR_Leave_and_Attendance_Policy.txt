@@ -1,0 +1,30 @@
+# HR Leave and Attendance Policy (2026)
+Document ID: HR-POL-2026-01
+Department: HR
+Access Level: AllEmployees
+Effective Date: January 1, 2026
+
+## 1. Purpose and Scope
+This policy governs annual paid leave, sick leave, casual leave, parental leave, and attendance expectations for all full-time employees at EnterpriseCorp (2,000+ employees across Engineering, IT, Finance, Sales, and Operations).
+
+## 2. Casual Leave (CL)
+Full-time employees are entitled to 12 days of Casual Leave (CL) per calendar year, credited monthly at 1 day per month.
+- Casual leave may be taken for personal matters, urgent errands, or short unplanned absences.
+- Up to 3 consecutive days of Casual Leave may be taken at a time without requiring HR director approval.
+- Unused Casual Leave expires on December 31 each year and cannot be carried forward or encashed.
+- Requests should be submitted in the HR Portal at least 24 hours in advance whenever possible.
+
+## 3. Sick Leave (SL)
+Employees receive 10 days of paid Sick Leave (SL) per calendar year, available in full from January 1.
+- For absences exceeding 2 consecutive business days, a registered medical practitioner's certificate must be uploaded to the HR Portal.
+- Unused Sick Leave does not carry forward into the next calendar year.
+
+## 4. Earned / Annual Leave (EL)
+Employees accrue 15 days of Earned Leave (EL) per calendar year (1.25 days per completed month of service).
+- Earned Leave requires manager approval at least 5 business days in advance for trips longer than 3 days.
+- Up to 10 days of unused Earned Leave may be carried forward to the following calendar year, capped at a maximum balance of 30 days.
+
+## 5. Remote Work and Hybrid Attendance
+- Standard core collaboration hours are 10:00 AM to 4:00 PM local office time.
+- Hybrid employees are expected on-site Tuesday through Thursday unless an approved remote exception is logged in the HR Portal.
+- Parental leave provides 16 weeks of paid primary caregiver leave and 6 weeks of paid secondary caregiver leave.

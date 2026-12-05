@@ -1,0 +1,17 @@
+# Security Incident Response and Escalation Matrix (RESTRICTED)
+Document ID: SEC-OPS-2026-99
+Department: Security
+Access Level: AdminOnly
+Owner: Chief Information Security Officer (CISO) & SOC
+
+## 1. Confidentiality Notice
+This document contains internal Security Operations Center (SOC) containment procedures and break-glass escalation contacts. Access is restricted strictly to Admin and Security leadership roles.
+
+## 2. Severity Classification
+- SEV-1 (Critical): Active ransomware, confirmed production data exfiltration, or compromised privileged IAM root credentials. Response SLA: 15 minutes.
+- SEV-2 (High): Phishing credential compromise on corporate SSO, lost unencrypted device, or unauthorized API key exposure in public repositories. Response SLA: 30 minutes.
+
+## 3. Break-Glass Containment Steps
+1. Immediately revoke active Okta sessions and rotate OAuth refresh tokens via the SOC Admin Console.
+2. Isolate the host in CrowdStrike Falcon using the `contain-host` playbook.
+3. Notify the CISO bridge channel (`#soc-sev1-bridge`) and preserve immutable audit logs for forensic chain-of-custody.

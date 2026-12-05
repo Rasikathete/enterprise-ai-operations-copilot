@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+ai-service-python/data/
+
+# .NET
+bin/
+obj/
+.dotnet_cli/
+*.db
+*.db-shm
+*.db-wal
+*.user
+
+# Frontend / Node
+node_modules/
+frontend/dist/
+.vite/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+*.env.local
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+.idea/

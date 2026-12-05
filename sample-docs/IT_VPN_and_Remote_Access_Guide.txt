@@ -1,0 +1,28 @@
+# IT VPN and Remote Access Troubleshooting Guide
+Document ID: IT-KB-2026-04
+Department: IT
+Access Level: AllEmployees
+Owner: Enterprise Infrastructure & NetOps
+
+## 1. Supported VPN Clients
+EnterpriseCorp uses Cisco AnyConnect Secure Mobility Client (v5.1+) for corporate Windows and macOS laptops, and WireGuard Enterprise for Linux engineering workstations.
+
+## 2. Common Error: "VPN Connection Failed – Authentication Timeout"
+If your VPN fails to connect with an authentication timeout or MFA push failure:
+1. Verify your corporate Wi-Fi or home internet connection is stable and not behind a captive portal (hotel/airport login page).
+2. Open the Okta Verify app on your mobile device and ensure device time is set to "Automatic". Clock skew > 30 seconds breaks TOTP/push tokens.
+3. Confirm you are connecting to the regional gateway matching your location (`vpn-us.enterprisecorp.internal`, `vpn-eu.enterprisecorp.internal`, or `vpn-apac.enterprisecorp.internal`).
+4. Restart the Cisco AnyConnect VPN Agent service (Windows: `services.msc` -> restart "Cisco Secure Client - AnyConnect VPN Agent").
+
+## 3. Common Error: "Connected to VPN but Cannot Reach Internal Apps"
+If VPN connects but Jira, Confluence, or internal dashboards fail to load:
+1. Flush your local DNS cache:
+   - Windows: run `ipconfig /flushdns` in Command Prompt.
+   - macOS: run `sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder`.
+2. Disconnect from any personal third-party VPNs (NordVPN, ExpressVPN, Cloudflare WARP) or browser proxy extensions, as split-tunnel routing conflicts drop internal `10.x.x.x` traffic.
+3. Verify your endpoint posture check in the tray icon shows "Compliant" (OS patches and CrowdStrike Falcon sensor active). Non-compliant devices are placed in quarantine VLAN.
+
+## 4. Escalation to IT NetOps
+If the issue persists after completing Sections 2 and 3, raise an IT & Network support ticket with:
+- Your employee ID, OS version, gateway hostname, and a screenshot of the AnyConnect Diagnostics tab.
+- Critical priority is assigned if the outage affects production on-call engineers.

@@ -1,0 +1,21 @@
+# Software Access and Licensing Standard Operating Procedure
+Document ID: IT-SOP-2026-09
+Department: IT
+Access Level: AllEmployees
+Owner: Identity & Access Management (IAM) Team
+
+## 1. Standard Self-Service Applications (Auto-Approved)
+All employees have automatic SSO access via Okta to:
+- Slack, Microsoft 365, Google Workspace, Zoom, Workday HR Portal, and Confluence Read-Only.
+
+## 2. Role-Based & Paid Software Requests
+The following tools require a Software Access request ticket and manager approval:
+- Engineering: GitHub Enterprise, JetBrains All Products Pack, Docker Business, Datadog, AWS IAM Identity Center roles.
+- Design & Product: Figma Organization Editor seat, Miro Enterprise, Linear.
+- Finance & Ops: NetSuite, Tableau Creator, Salesforce Enterprise.
+
+## 3. Approval Workflow and SLAs
+1. Submit a ticket under category "Access & Software" specifying the exact application name, required role/permission level (e.g., Viewer vs. Editor/Admin), and business justification.
+2. Direct manager approval is required for paid licenses exceeding $25/month.
+3. Standard fulfillment SLA is 1 business day after manager approval; urgent production access requests are fulfilled within 4 hours.
+4. Inactive paid licenses unused for 60 consecutive days are automatically reclaimed by IT Asset Management.
